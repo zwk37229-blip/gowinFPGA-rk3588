@@ -1,0 +1,3 @@
+Source/android/app/src/main/assets/app.js
+Source/android/app/src/main/assets/index.html
+Source/board/phone_server.c

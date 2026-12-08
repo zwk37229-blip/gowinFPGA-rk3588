@@ -1,0 +1,13 @@
+Source/android/app/src/main/assets/sherpa-zh/model.int8.onnx
+Source/android/app/src/main/jniLibs/arm64-v8a/libonnxruntime.so
+Source/android/app/src/main/jniLibs/arm64-v8a/libsherpa-onnx-c-api.so
+Source/android/app/src/main/jniLibs/arm64-v8a/libsherpa-onnx-cxx-api.so
+Source/android/app/src/main/jniLibs/arm64-v8a/libsherpa-onnx-jni.so
+Source/board/perception/rknn_api.h
+Source/fpga/src/vendor/dc_fifo/dc_fifo.v
+Source/fpga/src/vendor/eth_dcfifo/eth_dcfifo.v
+Source/fpga/src/vendor/gowin_pll/gowin_pll.v
+Source/fpga/src/vendor/gowin_pll/gowin_pll_mod.v
+Source/rk/libwayland-client.so
+Source/third_party/kotlin-stdlib-2.0.21.jar
+Source/third_party/sherpa/classes.jar
