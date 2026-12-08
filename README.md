@@ -18,6 +18,20 @@
 | --- | --- |
 | ![手机两路摄像头识别人和瓶子](docs/media/phone-detections.jpg) | ![车载 HDMI 屏幕显示地图和任务状态](docs/media/hdmi-navigation.jpg) |
 
+## 实物接线
+
+下面三张实拍来自参赛报告第 3.2.2 节图 26，保留了原图中的接口名称和红框标注。
+
+| USB 与 HDMI 接口 | FMC 转 GPIO 扩展板 |
+| --- | --- |
+| ![两个 USB-A 分别接无线网卡与激光雷达，HDMI TX1 接显示屏](docs/media/wiring-usb-hdmi.jpg) | ![FMC 转 GPIO 扩展板上的超声波、编码器与电机驱动接线](docs/media/wiring-fmc-gpio.jpg) |
+
+**双目摄像头与 IMU**　双目模组接 P7 的 40 针用户扩展口，IMU 接 P10 的 24 针混合电压扩展口。
+
+![实车正面接线，左侧红框为 P10 上的 IMU，右侧红框为 P7 上的双目摄像头模组](docs/media/wiring-stereo-imu.jpg)
+
+[参赛技术报告 · 图 26（PDF 第 44 页）](docs/competition-report.pdf)
+
 ## 本版的三条数据链
 
 | 数据从哪里来 | 在哪里处理 | 去哪读代码 |
